@@ -5,6 +5,8 @@ import webbrowser
 
 from interface import Ui_JARVIS  # Assuming Ui_JARVIS is defined in interface.py
 
+import utils.transport
+import utils.session
 class ExternalProcess(QtCore.QObject):
     update_text = QtCore.pyqtSignal(str)
 
